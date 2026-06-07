@@ -1,0 +1,47 @@
+images:
+  nginx_image:
+    repository: nginxinc/nginx-unprivileged
+    tag: 1.29.3-alpine
+  client_image:
+    repository: api.repoflow.io/repoflow-public/docker-public/library/repoflow-client
+    tag: 0.8.9
+  server_image:
+    repository: api.repoflow.io/repoflow-public/docker-public/library/repoflow-server
+    tag: 0.8.9
+  minio_image:
+    repository: minio/minio
+    tag: RELEASE.2025-07-23T15-54-02Z
+  hasura_image:
+    repository: hasura/graphql-engine
+    tag: v2.48.10
+  postgres_image:
+    repository: postgres
+    tag: 16.14-bookworm
+  postgres_upgrade_image:
+    repository: ixsystems/postgres-upgrade
+    tag: 1.2.10
+  container_utils_image:
+    repository: ixsystems/container-utils
+    tag: 1.0.2
+
+consts:
+  nginx_container_name: nginx
+  client_container_name: client
+  server_container_name: server
+  minio_container_name: minio
+  hasura_container_name: hasura
+  postgres_container_name: postgresql
+  perms_container_name: permissions
+
+  db_user: user
+  db_name: repoflow
+
+  s3_bucket: repoflow
+  # Internal port the bundled Nginx reverse proxy listens on inside the container.
+  nginx_internal_port: 8080
+  # Internal ports of the backing services (not published, only reachable in-app).
+  server_port: 3000
+  minio_api_port: 9000
+  minio_console_port: 9001
+  hasura_port: 8080
+  client_port: 8080

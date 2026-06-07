@@ -1,0 +1,46 @@
+resources:
+  limits:
+    cpus: 2.0
+    memory: 4096
+
+repoflow:
+  external_url: http://localhost:30439
+  admin_username: admin
+  additional_envs: []
+
+repoflow_secrets:
+  admin_password: testadminpass
+  db_password: testdbpass
+  s3_access_key: testaccesskey
+  s3_secret_key: testsecretkey
+  jwt_secret: testjwtsecret
+  hasura_admin_secret: testhasurasecret
+  cookie_secret: testcookiesecret
+  reset_password_jwt_secret: testresetsecret
+  pat_jwt_secret: testpatsecret
+
+run_as:
+  user: 568
+  group: 568
+
+network:
+  web_port:
+    bind_mode: published
+    port_number: 30439
+
+ix_volumes:
+  postgres_data: /opt/tests/mnt/repoflow/postgres_data
+  minio_data: /opt/tests/mnt/repoflow/minio_data
+
+storage:
+  postgres_data:
+    type: ix_volume
+    ix_volume_config:
+      dataset_name: postgres_data
+      create_host_path: true
+  minio_data:
+    type: ix_volume
+    ix_volume_config:
+      dataset_name: minio_data
+      create_host_path: true
+  additional_storage: []
