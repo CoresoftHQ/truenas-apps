@@ -1,0 +1,14 @@
+images:
+  image:
+    repository: sonatype/nexus3
+    tag: 3.91.1
+  container_utils_image:
+    repository: ixsystems/container-utils
+    tag: 1.0.2
+
+consts:
+  nexus_container_name: nexus
+  perms_container_name: permissions
+  data_path: /nexus-data
+  # Nexus listens on a fixed internal port (configurable only via nexus.properties).
+  internal_port: 8081

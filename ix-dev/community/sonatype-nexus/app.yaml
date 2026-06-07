@@ -1,0 +1,37 @@
+app_version: 3.91.1
+capabilities: []
+categories:
+- development
+changelog_url: https://help.sonatype.com/en/sonatype-nexus-repository-release-notes.html
+date_added: '2026-06-07'
+description: Sonatype Nexus Repository is a universal artifact repository manager
+  for storing, organizing, and distributing software components.
+home: https://www.sonatype.com/products/sonatype-nexus-repository
+host_mounts: []
+icon: https://media.sys.truenas.net/apps/sonatype-nexus/icons/icon.png
+keywords:
+- development
+- repository
+- artifacts
+lib_version: 2.3.6
+lib_version_hash: 5067fd69a830797f96075fe2fe08aa41e2ec08d7c94cf5c6d6256690be7e06ae
+maintainers:
+- email: dev@truenas.com
+  name: truenas
+  url: https://www.truenas.com/
+name: sonatype-nexus
+run_as_context:
+- description: Container [nexus] can run as any non-root user and group.
+  gid: 568
+  group_name: Host group is [apps]
+  uid: 568
+  user_name: Host user is [apps]
+screenshots: []
+sources:
+- https://apps.truenas.com/catalog/sonatype-nexus_community/
+- https://github.com/sonatype/nexus-public
+- https://help.sonatype.com/en/install-nexus-repository.html
+- https://hub.docker.com/r/sonatype/nexus3
+title: Sonatype Nexus Repository
+train: community
+version: 1.0.0
